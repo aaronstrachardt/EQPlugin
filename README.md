@@ -2,7 +2,7 @@
 
 An eight-band parametric equalizer, available as a standalone app and as a CLAP plugin. The signal processing runs on [DSPlib](https://github.com/aaronstrachardt/DSPlib), my own C++20 DSP library; JUCE provides the plugin shell and the user interface.
 
-![EQ Demo](assets/eq.gif)
+![EQ Demo](assets/eq-demo.gif)
 
 ## Features
 
