@@ -1,0 +1,10 @@
+[submodule "external/DSPlib"]
+	path = external/DSPlib
+	url = https://github.com/aaronstrachardt/DSPlib.git
+[submodule "external/JUCE"]
+	path = external/JUCE
+	url = https://github.com/juce-framework/JUCE.git
+[submodule "external/clap-juce-extensions"]
+	path = external/clap-juce-extensions
+	url = https://github.com/free-audio/clap-juce-extensions.git
+	branch = main
